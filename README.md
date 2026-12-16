@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [STAT News Article API](#stat-news-article-api) | `/v2/statnews/article` | 1 | Read one STAT News story |
-| [STAT News Search API](#stat-news-search-api) | `/v2/statnews/search` | 1 | List STAT News stories from the front page, a section URL, or a keyword. |
+| [STAT News Article API](#stat-news-article-api) | `/v2/statnews/article` | 100 | Read one STAT News story |
+| [STAT News Search API](#stat-news-search-api) | `/v2/statnews/search` | 100 | List STAT News stories from the front page, a section URL, or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one STAT News story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/statnews/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/statnews/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -146,7 +146,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List STAT News stories from the front page, a section URL, or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/statnews/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/statnews/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -297,7 +297,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/statnews/article` **1**, `/v2/statnews/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/statnews/article` **100**, `/v2/statnews/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the STAT News API return?
 
